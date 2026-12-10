@@ -1,0 +1,7 @@
+interface:
+  display_name: "Report Writing"
+  short_description: "中英文论文与技术报告的论证组织、多轮修改、证据核对和确认稿同步"
+  default_prompt: "Use $report-writing to address the current manuscript request while preserving approved arguments, paragraph roles, and claim-evidence boundaries."
+
+policy:
+  allow_implicit_invocation: true

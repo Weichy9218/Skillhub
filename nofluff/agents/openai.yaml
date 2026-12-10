@@ -1,0 +1,7 @@
+interface:
+  display_name: "NoFluff"
+  short_description: "保留含义和既定结构的中英文表达润色，按需提供文风扫描提示"
+  default_prompt: "Use $nofluff to improve clarity and flow while preserving meaning, necessary qualifications, and approved structure; treat optional lint findings as contextual hints."
+
+policy:
+  allow_implicit_invocation: true

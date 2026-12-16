@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slide Writing"
+  short_description: "提炼 PPT 结论，把术语讲明白，串起逐页逻辑、图表与口播"
+  default_prompt: "用 $slide-writing 把这份材料改成听众能复述的 PPT，提炼每页的要点，补齐关键理由，明确图上看哪里、口头怎么讲。"

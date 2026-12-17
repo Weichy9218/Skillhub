@@ -1,4 +1,4 @@
 interface:
   display_name: "Slide Writing"
-  short_description: "梳理 PPT 主线，提炼逐页结论，借鉴参考稿设计图表、版式与口播"
-  default_prompt: "用 $slide-writing 把这份材料讲成一场连贯的演示，写清听众要记住什么、每页该看哪里，以及为什么要翻到下一页。"
+  short_description: "从零构思或修改 PPT，梳理故事主线、提炼结论、设计图示与版面"
+  default_prompt: "用 $slide-writing 帮我把这份材料做成一场连贯的演示，安排好叙事顺序、每页的视觉重点和现场讲法。"
